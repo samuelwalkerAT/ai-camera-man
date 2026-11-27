@@ -4,6 +4,8 @@ A 3D-printed pan-tilt gimbal for the Kobra 3 camera, so the printer camera can l
 
 By **Mad Black Labs** (AfroTech Industries). Video + build log: https://web.makergarage.app/project/p_7169d6028be5
 
+**Don't have a printer, or want one printed and assembled?** Order prints and custom designs from PrintLabs: https://samuelwalkerat.wixsite.com/afrotech-industries
+
 ![parts](docs/parts_preview.png)
 
 ## What's here
